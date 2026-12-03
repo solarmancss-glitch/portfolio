@@ -1,4 +1,25 @@
-                    <button class="btn btn-outline-secondary" onclick="backupFile()">⬇ Backup</button>
-                    <a class="btn btn-outline-info" href="./inventory.xlsx" download="inventory-sample.xlsx">
-                        ⬇ Get Inventory Sample
-                    </a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOLARMAN | Inventory &amp; Quotation</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+    .sample-bar { height: 56px; padding: 8px 16px; display: flex; align-items: center; justify-content: flex-end; background: #f0f2f5; }
+    .sample-button { display: inline-block; padding: 10px 16px; border-radius: 6px; background: #0dcaf0; color: #102a36; text-decoration: none; font-weight: 700; }
+    .sample-button:hover { background: #31d2f2; }
+    iframe { display: block; width: 100%; height: calc(100% - 56px); border: 0; }
+  </style>
+</head>
+<body>
+  <div class="sample-bar">
+    <a class="sample-button" href="./inventory.xlsx" download="inventory-sample.xlsx">⬇ Get Inventory Sample</a>
+  </div>
+  <iframe
+    title="SOLARMAN inventory and quotation app"
+    src="https://cdn.jsdelivr.net/gh/solarmancss-glitch/portfolio@75c1f5ab0c6791675e92ae9447012de795bdb042/quote.html">
+  </iframe>
+</body>
+</html>
